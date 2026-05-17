@@ -1,0 +1,14 @@
+[
+  "test_analysis.py::TestDataIntegrity::test_no_duplicates_after_cleaning",
+  "test_analysis.py::TestDataIntegrity::test_total_sales_calculation",
+  "test_analysis.py::TestEcommerceAnalyzer::test_clean_data",
+  "test_analysis.py::TestEcommerceAnalyzer::test_complete_pipeline",
+  "test_analysis.py::TestEcommerceAnalyzer::test_create_visualizations",
+  "test_analysis.py::TestEcommerceAnalyzer::test_data_validation",
+  "test_analysis.py::TestEcommerceAnalyzer::test_error_handling",
+  "test_analysis.py::TestEcommerceAnalyzer::test_explore_data",
+  "test_analysis.py::TestEcommerceAnalyzer::test_generate_insights",
+  "test_analysis.py::TestEcommerceAnalyzer::test_initialization",
+  "test_analysis.py::TestEcommerceAnalyzer::test_load_data",
+  "test_analysis.py::TestEcommerceAnalyzer::test_save_report"
+]

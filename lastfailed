@@ -1,0 +1,6 @@
+{
+  "test_analysis.py::TestEcommerceAnalyzer::test_create_visualizations": true,
+  "test_analysis.py::TestEcommerceAnalyzer::test_generate_insights": true,
+  "test_analysis.py::TestEcommerceAnalyzer::test_save_report": true,
+  "test_analysis.py::TestEcommerceAnalyzer::test_complete_pipeline": true
+}

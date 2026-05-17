@@ -1,0 +1,4 @@
+Date,Product,Quantity,Price,Customer_ID,Region,Total_Sales
+2024-01-01,Phone,2,500,C001,East,1000
+2024-01-02,Laptop,1,1000,C002,West,1000
+2024-01-03,Tablet,3,300,C003,North,900
